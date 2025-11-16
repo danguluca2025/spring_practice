@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form method="post" th:action="@{/personal_info/check}" th:object="${personalInfoForm}">
+		郵便番号：<input type="text" th:field="*{postalCode}">
+		<span th:errors="*{postalCode}"></span><br>
+		都道府県名：<input type="text" th:field="*{prefName}">
+		<span th:errors="*{prefName}"></span><br>
+		年齢：<input type="text" th:field="*{age}">
+		<span th:errors="*{age}"></span><br>
+		<input type="submit" value="送信">
+	</form>
+</body>
+</html>

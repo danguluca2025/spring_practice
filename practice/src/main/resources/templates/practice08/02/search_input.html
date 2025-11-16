@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form method = "get" th:action="@{/fruits_shop/named/result}">
+		<select name="typeId">
+			<option th:each="type:${types}" 
+			th:value="${type.typeId}" th:text="${type.typeName}"></option>
+		</select>
+		<input type="number" name="minPrice">以上
+		<input type="number" name="maxPrice">以下
+		<input type="submit" value="送信">
+	</form>
+</body>
+</html>

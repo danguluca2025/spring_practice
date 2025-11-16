@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<table>
+		<tr>
+			<th>ID</th>
+			<th>フルーツ名</th>
+			<th>主な産地</th>
+			<th>産地の詳細</th>
+		</tr>
+		<tr th:each="fruitArea:${fruitsArea}">
+			<td th:text="${fruitArea.fruitId}"></td>
+			<td th:text="${fruitArea.fruitName}"></td>
+			<td th:text="${fruitArea.area.areaName}"></td>
+			<td th:text="${fruitArea.area.detail}"></td>
+		</tr>
+	</table>
+</body>
+</html>

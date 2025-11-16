@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>Spring 練習問題 基礎編 Practice5-01</h1>
+	<strong><a th:text="${bmi.name}"></a><a>さんのBMI</a></strong><br>
+	<br>
+	身長(cm)<a th:text="${bmi.height}"></a><br>
+	体重(kg)<a th:text="${bmi.weight}"></a><br>
+	BMI:<a th:text="${bmi.bmi}"></a><br><br>
+	<a th:href="@{/bmi/input}">入力画面に戻る</a>
+</body>
+
+</html>

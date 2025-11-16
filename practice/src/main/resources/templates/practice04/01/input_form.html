@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>Spring 練習問題 基礎編 Practice4-01</h1>
+	<p>GETとPOSTの違い</p>
+	<form method="get" th:action="@{/send/get_method}">
+		<h4>GET送信:今の気分はどの色？</h4>
+		<input type="radio" name="color" value="赤">赤
+		<input type="radio" name="color" value="オレンジ">オレンジ
+		<input type="radio" name="color" value="黄">黄
+		<input type="radio" name="color" value="緑">緑
+		<input type="radio" name="color" value="青">青
+		<input type="radio" name="color" value="紫">紫
+		<input type="submit" value="GETで送信">
+	</form>
+
+
+	<h4>POST送信:今の気分はどの色？</h4>
+	<form method="post" th:action="@{/send/post_method}">
+		<input type="radio" name="color" value="赤">赤
+		<input type="radio" name="color" value="オレンジ">オレンジ
+		<input type="radio" name="color" value="黄">黄
+		<input type="radio" name="color" value="緑">緑
+		<input type="radio" name="color" value="青">青
+		<input type="radio" name="color" value="紫">紫
+		<input type="submit" value="GETで送信">
+	</form>
+
+
+</body>
+
+</html>

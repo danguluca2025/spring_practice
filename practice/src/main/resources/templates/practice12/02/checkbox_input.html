@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<p>訪れたことある都道府県を選択：</p>
+	<form th:action="${#arrays.length}" th:href="@{/checkbox/result}">
+		<select>
+			<option value="1">北海道</option>
+			<option value="2">東京</option>
+			<option value="3">愛知</option>
+			<option value="4">大阪</option>
+			<option value="5">京都</option>
+			<option value="6">石川</option>
+			<option value="7">宮城</option>
+			<option value="8">広島</option>
+			<option value="9">福岡</option>
+			<option value="10">沖縄</option>
+		</select>
+		<input type="submit" value="送信">
+	</form>
+</body>
+</html>

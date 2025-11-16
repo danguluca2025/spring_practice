@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<form method="get" th:action="@{/fruits/select/area/result}">
+		<select name="areaId">
+			<option th:each="fruit:${fruitArea}" th:value="${fruit.areaId}" 
+			th:text="${fruit.areaName}"></option>
+		</select>
+		<input type="submit" value="送信">
+	</form>
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>Spring 練習問題 基礎編 Practice5-02</h1>
+	<h4>数あてゲーム</h4>
+	<form method="get" th:action="@{/numguess/judge}" >
+		<p>1～9の数値を入力してください。</p>
+		<input type="number" name="inputNum"><br>
+		<input type="submit" name="送信">
+	</form>
+</body>
+
+</html>

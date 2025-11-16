@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<p><strong>入力チェック　異常なし</strong></p>
+	<div th:object="${bodyTempForm}">
+		<span th:text="${#dates.format(bodyTempForm.inputDate,'yyyy/MM/dd')}"></span>
+		<span th:text="*{bodyTemp}"></span>
+	</div>
+	<p><strong>正常な体温です。問題ありません。</strong></p>
+	<a th:href="@{/body_temp/input}">入力画面に戻る</a>
+</body>
+</html>

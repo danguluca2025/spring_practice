@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Spring 練習問題 基礎編 Practice4-02</h1>
+	<p>Formクラスの利用</p>
+	<h4>下記の項目を入力し送信ボタンをクリックしてください。</h4>
+	<form method="post" th:action="@{/favorite/result}">
+		好きな果物は？	<input type="text" name="fruit"><br>
+		好きなスナックは？	<input type="text" name="snack"><br>
+		好きなスイーツは？<input type="text" name="sweet"><br>
+		好きなおかずは？<input type="text" name="sidedish"><br>
+		<input type="submit" value="送信">
+	</form>
+
+
+
+	
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div>果物一覧</div>
+	<table>
+		<tr>
+			<th>果物ID</th>
+			<th>果物名</th>
+			<th>果物の旬（月）</th>
+		</tr>
+		<tr th:each="fruit:${fruits}">
+			<th th:text="${fruit.fruitId}"></th>
+			<th th:text="${fruit.fruitName}"></th>
+			<th th:text="${fruit.seasonMonth}"></th>
+		</tr>
+	</table>
+</body>
+</html>

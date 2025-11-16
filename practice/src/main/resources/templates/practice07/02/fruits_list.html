@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	
+	検索対象地域：<span th:text="${areaName}"></span>
+	<table>
+		<tr>
+			<th>ID</th>
+			<th>名前</th>
+		</tr>
+		<tr th:each="fruit: ${fruits}">
+			<td th:text="${fruit.fruitId}"></td>
+			<td th:text="${fruit.fruitName}"></td>
+		</tr>
+	</table>
+</body>
+</html>

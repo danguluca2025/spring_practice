@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<p th:text="#{message.thankyou}"></p>
+	<div th:object="${personalInfoForm}">
+		郵便番号：<span th:text="*{postalCode}"></span><br>
+		都道府県名：<span th:text="*{prefName}"></span><br>
+		年齢：<span th:text="*{age}"></span>歳
+	</div>
+	<p><strong>正常な体温です。問題ありません。</strong></p>
+	<a th:href="@{/personal_info/input}">入力画面に戻る</a>
+</body>
+</html>

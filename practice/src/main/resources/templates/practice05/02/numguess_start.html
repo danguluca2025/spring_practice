@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+
+<body>
+	<h1>Spring 練習問題 基礎編 Practice5-02</h1>
+	<h4>数あてゲーム</h4>
+	<p>
+		コンピュータが決定した値を当てるゲームです。<br>
+		「数あてゲームスタート」をクリックすると入力画面が表示されます。<br>
+		入力画面で、1～9の数を入力→「判定」ボタンをクリックすると、当たり判定を行います。<br>
+		「当たり」と表示されるまで、頑張りましょう！
+	</p>
+	<a th:href="@{/numguess/input}">数あてゲームスタート</a>
+</body>
+
+</html>

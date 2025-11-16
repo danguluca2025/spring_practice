@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<p><strong>属する商品の多い順に種別一覧</strong></p>
+	<table>
+		<tr>
+			<th>種別ID</th>
+			<th>種別名</th>
+		</tr>
+		<tr th:each="fruitsCount:${fruitsCounts}">
+			<td th:text="${fruitsCount.typeId}"></td>
+			<td th:text="${fruitsCount.typeName}"></td>
+		</tr>
+	</table>
+</body>
+</html>

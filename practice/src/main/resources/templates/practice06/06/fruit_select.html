@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form method = "post" th:action="@{/fruits/update/input}">
+		<select name="fruitId">
+			<option th:each="fruit:${fruitName}" th:value="${fruit.fruitId}" th:text="${fruit.fruitName}"></option>
+<!--			<option value="とちおとめ">とちおとめ</option>-->
+<!--			<option value="さがほのか">さがほのか</option>-->
+<!--			<option value="あすかルビー">あすかルビー</option>-->
+<!--			<option value="温州みかん">温州みかん</option>-->
+<!--			<option value="紅マドンナ">紅マドンナ</option>-->
+<!--			<option value="大三島ネーブル">大三島ネーブル</option>-->
+<!--			<option value="グレープフルーツ">グレープフルーツ</option>-->
+<!--			<option value="アボガド">アボガド</option>-->
+
+		</select>
+		<input type="submit" value="送信">
+	</form>
+</body>
+</html>
